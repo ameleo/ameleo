@@ -3,8 +3,9 @@
 Améléo is an IT consultancy in Saint-Étienne, France. We set up and maintain infrastructure, networks
 and security for small and mid-sized companies. Website: [ameleo.fr](https://ameleo.fr)
 
-This account hosts **qemu-dbus-webrtc**, an open-source remote desktop for QEMU/KVM virtual machines.
-It streams each VM from the hypervisor host over WebRTC, to a web browser or a native client.
+This account also hosts **qemu-dbus-webrtc**, a personal open-source project of Améléo's founder,
+Mickaël Bourneuf: a remote desktop for QEMU/KVM virtual machines, streamed from the hypervisor host over
+WebRTC to a web browser or a native client. Anyone can install it.
 
 ## Repositories
 
